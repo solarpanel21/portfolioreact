@@ -1,6 +1,4 @@
-# Asher Drake Portfolio (React SPA)
-
-Personal portfolio built with **React + Vite** as a single-page application using client-side routing.
+Personal portfolio built with React + Vite as a single-page application using client-side routing.
 
 ## Features
 
@@ -10,13 +8,6 @@ Personal portfolio built with **React + Vite** as a single-page application usin
 4. Contact section with direct links plus a validated contact form.
 5. Framer Motion route/card transitions and responsive CSS Modules styling.
 
-## Tech Stack
-
-- React
-- React Router
-- Framer Motion
-- CSS Modules
-- Vite
 
 ## Local Setup
 
@@ -31,18 +22,6 @@ npm run dev
 npm run build
 ```
 
-## GitHub Pages Deployment
-
-1. Update the `homepage` field in `package.json` with your GitHub username.
-2. If your repo name is not `portfolioreact`, update the `base` value in `vite.config.js`.
-3. Deploy:
-
-```bash
-npm run deploy
-```
-
-This publishes the production build from `dist/` to the `gh-pages` branch.
 
 ## Demo Video
-
-Add your 2-3 minute project walkthrough link here after recording.
+https://youtu.be/nxEe6iEDnmI
