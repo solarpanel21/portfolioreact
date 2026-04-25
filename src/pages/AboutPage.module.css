@@ -1,0 +1,38 @@
+.about {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 1.4rem;
+}
+
+.about h2 {
+  margin-top: 1.25rem;
+}
+
+.skills {
+  border: 1px solid var(--panel-border);
+  border-radius: 18px;
+  background: rgba(0, 135, 108, 0.22);
+  padding: 0.9rem 1.15rem;
+  height: fit-content;
+}
+
+.skills h2 {
+  margin-top: 0;
+}
+
+.skills ul,
+.about ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.skills li,
+.about li {
+  margin: 0.45rem 0;
+}
+
+@media (max-width: 900px) {
+  .about {
+    grid-template-columns: 1fr;
+  }
+}

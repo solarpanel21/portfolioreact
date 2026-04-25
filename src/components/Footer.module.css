@@ -1,0 +1,36 @@
+.footer {
+  width: min(1100px, calc(100% - 1.5rem));
+  margin: 0 auto 1.25rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.55);
+  box-shadow: var(--shadow);
+  padding: 0.9rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.copy {
+  margin: 0;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  gap: 1rem;
+}
+
+.links a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    width: calc(100% - 1rem);
+    flex-direction: column;
+    text-align: center;
+  }
+}

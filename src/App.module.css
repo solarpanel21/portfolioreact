@@ -1,0 +1,31 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  width: min(1100px, calc(100% - 1.5rem));
+  margin: 7rem auto 1.5rem;
+  flex: 1;
+}
+
+.pageWrap {
+  border: 1px solid rgba(137, 255, 234, 0.4);
+  border-radius: 24px;
+  background: rgba(0, 0, 0, 0.55);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+  padding: 2rem;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    margin-top: 6rem;
+    width: calc(100% - 1rem);
+  }
+
+  .pageWrap {
+    padding: 1.25rem;
+  }
+}

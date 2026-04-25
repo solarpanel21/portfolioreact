@@ -1,0 +1,63 @@
+:root {
+  --accent: #19ffa3;
+  --accent-hover: #91ffee;
+  --text: #f2ffff;
+  --muted: rgba(242, 255, 255, 0.82);
+  --panel-bg: rgba(0, 0, 0, 0.55);
+  --panel-border: rgba(137, 255, 234, 0.4);
+  --shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: 'Courier New', Courier, monospace;
+  background-image: url('./assets/portfoliobg.gif');
+  background-repeat: repeat;
+  background-size: auto;
+  background-position: top left;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(
+    circle at 20% 15%,
+    rgba(10, 83, 94, 0.35),
+    rgba(0, 0, 0, 0.7) 65%
+  );
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+p {
+  line-height: 1.7;
+  margin-top: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--accent-hover);
+}

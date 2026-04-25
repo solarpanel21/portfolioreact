@@ -1,0 +1,60 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 1rem;
+}
+
+.info {
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  background: rgba(0, 135, 108, 0.22);
+  padding: 1rem;
+  height: fit-content;
+}
+
+.info ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.form {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.form input,
+.form textarea {
+  border-radius: 8px;
+  border: 1px solid rgba(137, 255, 234, 0.45);
+  background: rgba(0, 0, 0, 0.35);
+  color: var(--text);
+  padding: 0.6rem 0.7rem;
+  font: inherit;
+}
+
+.form button {
+  margin-top: 0.5rem;
+  width: fit-content;
+  border-radius: 999px;
+  border: 1px solid rgba(137, 255, 234, 0.45);
+  background: rgba(14, 106, 111, 0.4);
+  color: var(--text);
+  padding: 0.55rem 0.95rem;
+  cursor: pointer;
+}
+
+.error {
+  color: #ffb2b2;
+  font-size: 0.9rem;
+}
+
+.success {
+  color: var(--accent);
+  margin: 0;
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
